@@ -29,6 +29,8 @@ import {
 import ServerInfoDropdown from './ServerInfoDropdown';
 import { Initials, ServerButtonWrapper } from './styles';
 import { useDropdownVisibility } from './useDropdownVisibility';
+import CustomWorkspaceItem from '../../assets//icon_32x32.png';
+
 
 type ServerButtonProps = {
   className?: string;
@@ -168,15 +170,13 @@ const ServerButton = ({
           overflow='visible'
           icon={
             <Box>
-              <Initials visible={!favicon}>{initials}</Initials>
+              <Initials visible={false}>{initials}</Initials>
               <Box>
-                {!!favicon && (
-                  <Avatar
-                    draggable='false'
-                    url={favicon ?? ''}
-                    size='x28'
-                  ></Avatar>
-                )}
+                <Avatar
+                  draggable='false'
+                  url={CustomWorkspaceItem}
+                  size='x28'
+                ></Avatar>
               </Box>
             </Box>
           }

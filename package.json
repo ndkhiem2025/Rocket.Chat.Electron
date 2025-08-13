@@ -3,7 +3,7 @@
   "workspaces": [
     "workspaces/*"
   ],
-  "productName": "Rocket.Chat",
+  "productName": "Sunrise.Chat",
   "name": "rocketchat",
   "description": "Official OSX, Windows, and Linux Desktop Clients for Rocket.Chat",
   "version": "4.7.1",
@@ -15,7 +15,8 @@
   "keywords": [
     "rocketchat",
     "desktop",
-    "electron"
+    "electron",
+    "sunrisechat"
   ],
   "repository": {
     "type": "git",
@@ -97,6 +98,7 @@
     "@rocket.chat/prettier-config": "~0.31.25",
     "@rollup/plugin-babel": "~6.0.4",
     "@rollup/plugin-commonjs": "~25.0.7",
+    "@rollup/plugin-image": "~3.0.3",
     "@rollup/plugin-json": "~6.1.0",
     "@rollup/plugin-node-resolve": "~15.2.3",
     "@rollup/plugin-replace": "~5.0.5",

@@ -13,13 +13,13 @@ exports.default = async function afterPack(context) {
   switch (context.electronPlatformName) {
     case 'darwin':
     case 'mas':
-      appPath = `${context.appOutDir}/Rocket.Chat.app`;
+      appPath = `${context.appOutDir}/Sunrise.Chat.app`;
       break;
     case 'win32':
-      appPath = `${context.appOutDir}/Rocket.Chat.exe`;
+      appPath = `${context.appOutDir}/Sunrise.Chat.exe`;
       break;
     default:
-      appPath = `${context.appOutDir}/rocketchat-desktop`;
+      appPath = `${context.appOutDir}/sunrisechat-desktop`;
       break;
   }
 

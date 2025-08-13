@@ -9,6 +9,7 @@ import replace from '@rollup/plugin-replace';
 import builtinModules from 'builtin-modules';
 import electron from 'electron';
 import copy from 'rollup-plugin-copy';
+import image from '@rollup/plugin-image';
 
 import appManifest from './package.json' with { type: 'json' };
 
@@ -159,6 +160,7 @@ export default [
         'process.env.NODE_ENV': JSON.stringify(NODE_ENV),
         'preventAssignment': true,
       }),
+      image(),
       babel({
         babelHelpers: 'bundled',
         extensions,
@@ -274,5 +276,6 @@ export default [
       sourcemap: 'inline',
       interop: 'auto',
     },
-  },
+  }
+  
 ];
